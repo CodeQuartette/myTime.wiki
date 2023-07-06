@@ -1,54 +1,22 @@
-## Branch Rule
-
-- main
-- dev
-- dev-be
-- dev-fe
-
-fe,be 폴더 나누기.
-
-## Convention
-
-[be/fe| |] 
-feautrue/#1/기능이름
-
-
-## Commit 
-
-[이슈번호] Commit타입: :이모지: 본문 <br>
-ex. <br>`[#1] feat: :sparkles: 사이드바 스켈레톤 코드 구현`
-
-|Commit 종류|Commit 타입|
-|-----------|----------|
-|Initial commit|init:|
-|New Feature|feat:|
-|Bug Fix    |bug:|
-|Refactor Code|refactor:|
-|Documentation|docs:|
-|Styling UI|style:|
-
-
-
 ## Issue Convention
 
-`[FE|BE|iOS] {요구사항 제목 or 구현할 기능의 제목}`
+`[FE|BE] {요구사항 제목 or 구현할 기능의 제목}`
 
 ### Examples
 - Frontend Issue : `[FE] Main UI 구현`
 - Backend Issue : `[BE] Spring Data JDBC를 통한 데이터베이스 연동`
-- iOS Issue : `[iOS] Main UI 구현`
-- Common Issue : `[FE,BE,iOS] 공통 내용`
+- Common Issue : `[FE,BE] 공통 내용`
 
 ## Branch Convention
 
-`{FE/BE/iOS}/{branch header}/{short description}`
+`{FE/BE}/{branch header}/{short description}`
 
 - branch header rule
-  - master : 배포 가능한 상태의 브랜치 -> `team10`, `dev`, `backend`, `frontend`
-  - develop : 개발을 진행하는 브랜치 -> 이 프로젝트에서는 `master` 브랜치와 동일하므로 생략
+  - main : 배포 가능한 상태의 브랜치 -> `myTime`, `dev`, `backend`, `frontend`
+  - develop : 개발을 진행하는 브랜치 -> 이 프로젝트에서는 `main` 브랜치와 동일하므로 생략
   - feature : 새로운 기능 개발 및 버그 수정이 필요할 때마다 `develop` 브랜치로부터 분기
     -> 하지만 `develop`대신에 새로운 기능 개발 시 그냥 `feature` 사용
-  - hotfix : `master`(배포 가능한 상태)에서 긴급하게 수정을 해야할 경우 `master`로부터 분기
+  - hotfix : `main`(배포 가능한 상태)에서 긴급하게 수정을 해야할 경우 `main`로부터 분기
   - release : 이번 출시 버전을 준비하는 브랜치, 이번 프로젝트에서는 사용 x
 
 - example : `FE/feature/login`
