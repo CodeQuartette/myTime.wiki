@@ -67,9 +67,9 @@ POST /login
 
 ---
 
-### 회원 수정(닉네임(중복체크), 비밀번호) (PUT)
+### 회원 수정(닉네임(중복체크), 비밀번호)
 ```
-PUT /user?id=1
+PATCH /user?id=1
 ```
 
 - request query parameter
