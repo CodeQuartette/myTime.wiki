@@ -262,7 +262,7 @@ Authorization: Bearer {token}
 - request
 ```
 {
-  "date" : "2023-9-25"
+  "day" : "2023-9-25"
 }
 ```
 
@@ -271,7 +271,7 @@ Authorization: Bearer {token}
 {
   "schedules" : [
     {
-      "id" : 1
+      "id" : 1,
       "title" : "결혼식 참석",
       "color" : {
                   "id" : 1,
@@ -283,7 +283,7 @@ Authorization: Bearer {token}
       "alert" : false
     },
     {
-      "id" : 2
+      "id" : 2,
       "title" : "로빈 만나기",
       "color" : {
                   "id" : 1,
@@ -638,7 +638,7 @@ Authorization: Bearer {token}
 {
   "habitList" : [
     {
-      "id" : 1
+      "id" : 1,
       "startDay" : "2023-7-6",
       "endDay" : "2023-9-6",
       "repeatDay" : ["MON", "SAT"],
