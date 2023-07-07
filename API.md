@@ -189,7 +189,7 @@ Authorization: Bearer {token}
 
 ---
 
-- 일정 수정
+### 일정 수정
 ```
 PATCH /schedule?id=1
 ```
