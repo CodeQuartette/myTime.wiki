@@ -128,7 +128,7 @@ Authorization: Bearer {token}
 
 ---
 
-- 회원 조회
+### 회원 조회
 ```
 GET /user?id=1
 ```
