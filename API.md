@@ -509,10 +509,9 @@ Authorization: Bearer {token}
 - request
 ```
 {
-  "startDay" : "2023-7-6",
-  "endDay" : "2023-8-6",
+  "startDay" : "2023-07-06",
   "repeatDay" : ["MON", "FRI"],
-  "categoryId" : 1,
+  "category" : "EXERCISE",
   "categoryContent" : "자전거 타기",
   "isBlind" : false,
 }
@@ -521,7 +520,7 @@ Authorization: Bearer {token}
 - response
 ```
 {
-  "ststus" : 201
+  "status" : 201
 }
 ```
 
@@ -546,9 +545,8 @@ Authorization: Bearer {token}
 ```
 {
   "startDay" : "2023-8-6",
-  "endDay" : "2023-9-6",
   "repeatDay" : ["MON", "SAT"],
-  "categoryId" : 1,
+  "category" : "EXERCISE",
   "categoryContent" : "자전거 타기",
   "isBlind" : true,
 }
@@ -557,7 +555,7 @@ Authorization: Bearer {token}
 - response
 ```
 {
-  "ststus" : 201
+  "status" : 201
 }
 ```
 
@@ -581,7 +579,7 @@ Authorization: Bearer {token}
 - response
 ```
 {
-  "ststus" : 201
+  "status" : 201
 }
 ```
 
@@ -606,9 +604,8 @@ Authorization: Bearer {token}
 ```
 {
   "startDay" : "2023-8-6",
-  "endDay" : "2023-9-6",
   "repeatDay" : ["MON", "SAT"],
-  "categoryId" : 1,
+  "categoryId" : "EXERCISE",
   "categoryContent" : "자전거 타기",
   "isBlind" : true,
 }
@@ -629,7 +626,7 @@ Authorization: Bearer {token}
 - request
 ```
 {
-  "day" : "2023-7-6"
+  "day" : "2023-07-06"
 }
 ```
 
@@ -640,18 +637,16 @@ Authorization: Bearer {token}
     {
       "id" : 1,
       "startDay" : "2023-7-6",
-      "endDay" : "2023-9-6",
       "repeatDay" : ["MON", "SAT"],
-      "categoryId" : 1,
+      "category" : "EXERCISE",
       "categoryContent" : "자전거 타기",
       "isBlind" : true,
     },
     {
       "id" : 2,
       "startDay" : "2023-7-6",
-      "endDay" : "2023-9-6",
       "repeatDay" : ["MON", "FIR"],
-      "categoryId" : 2,
+      "category" : "TAKE_MEDICINE",
       "categoryContent" : "알약 챙겨먹기",
       "isBlind" : false,
     }
