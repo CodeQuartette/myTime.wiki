@@ -2,17 +2,7 @@
 
 ### 일반 회원가입(우리 DB에 password 암호화해서 저장)     
 ```
-POST  /signup?id=1
-```
-
-- request query parameter  
-```
-id=1
-```
-
-- request header  
-```
-Authorization: Bearer {token}
+POST  /signup
 ```
 
 - request body  
@@ -25,7 +15,6 @@ Authorization: Bearer {token}
   "password" : "1234",
   "profileImage" : "https://www.challansdeparis.co.kr/web/product/big/202204/4bb42db09fd829954ac4d443cb1e3d6c.jpg",
   "gender" : 1 //male : 0, female : 1
-  "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
  }
 ```
 
@@ -173,8 +162,8 @@ Authorization: Bearer {token}
 {
   "title" : "결혼식 참석",
   "colorId" : 1,
-  "startDay" : "2023-9-23" or "2023-9-23 T15:00:00",
-  "endDay" : null or "2023-9-24" or "2023-9-24 T12:00:00",
+  "startDate" : "2023-9-23" or "2023-9-23 T15:00:00",
+  "endDate" : null or "2023-9-24" or "2023-9-24 T12:00:00",
   "isSpecificTime" : true,
   "alert" : true
 }
@@ -209,8 +198,8 @@ Authorization: Bearer {token}
 {
   "title" : "결혼식 참석",
   "colorId" : 2,
-  "startDay" : "2023-9-25" or "2023-9-25 T15:00:00",
-  "endDay" : null or "2023-9-26" or "2023-9-26 T12:00:00",
+  "startDate" : "2023-9-25" or "2023-9-25 T15:00:00",
+  "endDate" : null or "2023-9-26" or "2023-9-26 T12:00:00",
   "isSpecificTime" : true
   "alert" : false
 }
@@ -262,7 +251,7 @@ Authorization: Bearer {token}
 - request
 ```
 {
-  "day" : "2023-9-25"
+  "date" : "2023-9-25"
 }
 ```
 
@@ -277,8 +266,8 @@ Authorization: Bearer {token}
                   "id" : 1,
                   "RGB" : "#00ff00"
                 },
-      "startDay" : "2023-9-23 T15:00:00",
-      "endDay" : "2023-9-24 T12:00:00",
+      "startDate" : "2023-9-23 T15:00:00",
+      "endDate" : "2023-9-24 T12:00:00",
       "isSpecificTime" : true
       "alert" : false
     },
@@ -289,8 +278,8 @@ Authorization: Bearer {token}
                   "id" : 1,
                   "RGB" : "#00ff00"
                 },
-      "startDay" : "2023-9-24 T15:00:00",
-      "endDay" : null,
+      "startDate" : "2023-9-24 T15:00:00",
+      "endDate" : null,
       "isSpecificTime" : true
       "alert" : true
     }
@@ -343,7 +332,7 @@ Authorization: Bearer {token}
               "id" : 1,
               "RGB" : "#00ff00"
             },
-  "day" : "2023-9-20",
+  "date" : "2023-9-20",
   "isBlind" : true
 }
 ```
@@ -380,7 +369,7 @@ Authorization: Bearer {token}
               "id" : 2,
               "RGB" : "#1ff00"
             },
-  "day" : "2023-9-20",
+  "date" : "2023-9-20",
   "isBlind" : false
 }
 ```
@@ -462,7 +451,7 @@ Authorization: Bearer {token}
 - request
 ```
 {
-  "day" : "2023-7-6"
+  "date" : "2023-7-6"
 }
 ```
 
@@ -509,7 +498,7 @@ Authorization: Bearer {token}
 - request
 ```
 {
-  "startDay" : "2023-07-06",
+  "startDate" : "2023-07-06",
   "repeatDay" : ["MON", "FRI"],
   "category" : "EXERCISE",
   "categoryContent" : "자전거 타기",
@@ -544,7 +533,7 @@ Authorization: Bearer {token}
 - request
 ```
 {
-  "startDay" : "2023-8-6",
+  "startDate" : "2023-8-6",
   "repeatDay" : ["MON", "SAT"],
   "category" : "EXERCISE",
   "categoryContent" : "자전거 타기",
@@ -603,7 +592,7 @@ Authorization: Bearer {token}
 - response
 ```
 {
-  "startDay" : "2023-8-6",
+  "startDate" : "2023-8-6",
   "repeatDay" : ["MON", "SAT"],
   "categoryId" : "EXERCISE",
   "categoryContent" : "자전거 타기",
@@ -626,7 +615,7 @@ Authorization: Bearer {token}
 - request
 ```
 {
-  "day" : "2023-07-06"
+  "date" : "2023-07-06"
 }
 ```
 
@@ -636,7 +625,7 @@ Authorization: Bearer {token}
   "habitList" : [
     {
       "id" : 1,
-      "startDay" : "2023-7-6",
+      "startDate" : "2023-7-6",
       "repeatDay" : ["MON", "SAT"],
       "category" : "EXERCISE",
       "categoryContent" : "자전거 타기",
@@ -644,7 +633,7 @@ Authorization: Bearer {token}
     },
     {
       "id" : 2,
-      "startDay" : "2023-7-6",
+      "startDate" : "2023-7-6",
       "repeatDay" : ["MON", "FIR"],
       "category" : "TAKE_MEDICINE",
       "categoryContent" : "알약 챙겨먹기",
@@ -709,8 +698,8 @@ Authorization: Bearer {token}
                     "id" : 1,
                     "RGB" : "#00ff00"
                   },
-        "startDay" : "2023-7-23",
-        "endDay" : "2023-7-24",
+        "startDate" : "2023-7-23",
+        "endDate" : "2023-7-24",
       },
       {
         "id" : 2,
@@ -719,8 +708,8 @@ Authorization: Bearer {token}
                     "id" : 1,
                     "RGB" : "#00ff00"
                   },
-        "startDay" : "2023-9-24",
-        "endDay" : null,
+        "startDate" : "2023-9-24",
+        "endDate" : null,
       }
     ], 
     "todolist" : [  // isDone은 여부에 따라 색 차이, 백엔드에서 isBlind에 따라 필터해서 전달
@@ -731,7 +720,7 @@ Authorization: Bearer {token}
                     "id" : 1,
                     "RGB" : "#00ff00"
                   },
-        "day" : "2023-7-28"
+        "date" : "2023-7-28"
         "isDone" : false
       },
       {
@@ -741,15 +730,15 @@ Authorization: Bearer {token}
                     "id" : 2,
                     "RGB" : "#11ff00"
                   },
-        "day" : "2023-7-29"
+        "date" : "2023-7-29"
         "isDone" : false
       }
     ],
     "habit" : [  // isDone은 여부에 따라 색 차이, 백엔드에서 isBlind에 따라 필터해서 전달
       {
         "id" : 1,
-        "startDay" : "2023-7-6",
-        "endDay" : "2023-9-6",
+        "startDate" : "2023-7-6",
+        "endDate" : "2023-9-6",
         "repeatDay" : ["MON", "SAT"],
         "categoryId" : 1,
         "categoryContent" : "자전거 타기",
@@ -757,8 +746,8 @@ Authorization: Bearer {token}
       },
       {
         "id" : 2,
-        "startDay" : "2023-7-6",
-        "endDay" : "2023-9-6",
+        "startDate" : "2023-7-6",
+        "endDate" : "2023-9-6",
         "repeatDay" : ["MON", "FIR"],
         "categoryId" : 2,
         "categoryContent" : "알약 챙겨먹기",
