@@ -157,6 +157,12 @@ POST /schedule
 Authorization: Bearer {token}
 ```
 
+- request query parameter
+```
+userId=1
+```
+
+
 - request
 ```
 {
