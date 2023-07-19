@@ -75,6 +75,8 @@ Authorization: Bearer {token}
 ```
 { 
   "nickname" : "트리이"
+  "password" : "1234" // 유저 확인
+  "newPassword" : "5678" // 비밀번호 변경 시
 }
 ```
 
