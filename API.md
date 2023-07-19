@@ -95,7 +95,7 @@ Authorization: Bearer {token}
 
 ---
 
-### 회원 탈퇴
+### 회원 탈퇴(탈퇴 시 비밀번호 확인)
 ```
 DELETE /user?id=1
 ```
@@ -108,6 +108,13 @@ id=1
 - request header
 ```
 Authorization: Bearer {token}
+```
+
+- request
+```
+{ 
+  "password" : "1234"
+}
 ```
 
 - response
