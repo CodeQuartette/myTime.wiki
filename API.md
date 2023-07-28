@@ -619,7 +619,7 @@ Authorization: Bearer {token}
 
 ### 일 별 습관 조회
 ```
-GET /habits?date=2023-07-06
+GET /habit?date=2023-07-06
 ```
 
 - request header
