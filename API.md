@@ -629,26 +629,22 @@ Authorization: Bearer {token}
 
 - response
 ```
-{
-  "habitList" : [
+[
     {
-      "id" : 1,
-      "startDate" : "2023-7-6",
-      "repeatDay" : ["MON", "SAT"],
-      "category" : "EXERCISE",
-      "categoryContent" : "자전거 타기",
-      "isBlind" : true,
+        "habitId": 1,
+        "category": "EXERCISE",
+        "categoryContent": "헬스1",
+        "date": "2023-07-24",
+        "done": false
     },
     {
-      "id" : 2,
-      "startDate" : "2023-7-6",
-      "repeatDay" : ["MON", "FIR"],
-      "category" : "TAKE_MEDICINE",
-      "categoryContent" : "알약 챙겨먹기",
-      "isBlind" : false,
+        "habitId": 2,
+        "category": "EXERCISE",
+        "categoryContent": "헬스2",
+        "date": "2023-07-24",
+        "done": false
     }
-  ]
-}
+]
 ```
 
 ---
@@ -660,18 +656,16 @@ GET /category
 
 - response
 ```
-{
-  "categoryList" [
-    {
-      "id" : 1,
-      "name" : "운동하기"
-    },
-    {
-      "id" : 2,
-      "name" : "독서하기"
-    }
-  ]
-}
+[
+    "EXERCISE",
+    "TAKE_MEDICINE",
+    "WEIGHING",
+    "MEMORIZE_ENGLISH_WORDS",
+    "DRINK_WATER",
+    "JOGGING",
+    "WRITE_A_DIARY",
+    "CLEAN_HOUSE"
+]
 ```
 
 ---
