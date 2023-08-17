@@ -47,3 +47,11 @@
 - https://deepsource.io/blog/git-branch-naming-conventions/
 - https://hackernoon.com/git-branch-naming-convention-7-best-practices-to-follow-1c2l33g2
 - https://codingsight.medium.com/git-branching-naming-convention-best-practices-a71d5603373a
+
+## Method Naming Convention
+- Service method에서 find Entity하는 경우, findXxx or findAllXxx로 네이밍한다.
+- findXxx 또는 findAllXxx는 overloading하는 개념으로 parameter가 다르더라도 메소드명은 동일하게 가지고 간다.
+
+## ETC
+- Service에서는 Entity를 return하고, Controller에서 DTO로 변환한다.
+- interface의 접근제어자는 기본이 public으로, 접근제어자를 적지 않는다.
